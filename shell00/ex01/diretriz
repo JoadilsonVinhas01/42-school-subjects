@@ -1,0 +1,71 @@
+EXERCISE 01 – testShell00
+
+Objetivo: criar um ficheiro com exatamente 40 bytes, configurar as permissões e a data de modificação e criar um arquivo TAR.
+
+Passo 1 – Criar a pasta
+
+mkdir ex01
+
+Passo 2 – Entrar na pasta
+
+cd ex01
+
+Passo 3 – Criar o ficheiro
+
+touch testShell00
+
+Passo 4 – Inserir exatamente 40 bytes
+
+printf "123456789012345678901234567890123456789" > testShell00
+
+São 39 algarismos mais uma quebra de linha, totalizando 40 bytes.
+
+Passo 5 – Verificar o tamanho
+
+wc -c testShell00
+
+Resultado esperado:
+
+40 testShell00
+
+Passo 6 – Configurar as permissões
+
+chmod 455 testShell00
+
+As permissões correspondem a:
+
+-r--r-xr-x
+
+Passo 7 – Configurar a data
+
+touch -t 202506012342 testShell00
+
+Formato:
+
+AAAAMMDDHHMM
+
+Passo 8 – Verificar
+
+ls -l
+
+O resultado deve apresentar:
+
+-r--r-xr-x ... 40 Jun  1 23:42 testShell00
+
+Passo 9 – Criar o arquivo TAR
+
+tar -cf testShell00.tar testShell00
+
+Passo 10 – Verificar o arquivo
+
+tar -tf testShell00.tar
+
+Deve apresentar:
+
+testShell00
+
+Passo 11 – Voltar
+
+cd ..
+
+Ficheiro de entrega: ex01/testShell00.tar

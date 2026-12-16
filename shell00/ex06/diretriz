@@ -1,0 +1,39 @@
+EXERCISE 06 – gitignore
+
+Objetivo: criar um script que lista os ficheiros existentes ignorados pelo Git.
+
+Passo 1 – Criar a pasta
+
+mkdir ex06
+
+Passo 2 – Entrar
+
+cd ex06
+
+Passo 3 – Criar o ficheiro
+
+touch git_ignore.sh
+
+Passo 4 – Escrever o comando
+
+echo "git ls-files --others --ignored --exclude-standard" > git_ignore.sh
+
+Passo 5 – Visualizar
+
+cat git_ignore.sh
+
+Passo 6 – Testar
+
+Executar dentro de um repositório Git com ficheiros ignorados:
+
+bash git_ignore.sh
+
+Passo 7 – Verificar a formatação
+
+bash git_ignore.sh | cat -e
+
+Passo 8 – Voltar
+
+cd ..
+
+Ficheiro de entrega: ex06/git_ignore.sh

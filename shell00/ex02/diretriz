@@ -1,0 +1,90 @@
+EXERCISE 02 – Oh yeah, mooore...
+
+Objetivo: criar ficheiros, diretórios, links físicos e simbólicos, configurar permissões, tamanhos e datas.
+
+Passo 1 – Criar a pasta
+
+mkdir ex02
+
+Passo 2 – Entrar
+
+cd ex02
+
+Passo 3 – Criar os diretórios
+
+mkdir test0 test2
+
+Passo 4 – Criar os ficheiros
+
+touch test1 test3 test4
+
+Passo 5 – Criar um hard link
+
+ln test3 test5
+
+O test5 passa a apontar para o mesmo inode de test3.
+
+Passo 6 – Criar um symbolic link
+
+ln -s test0 test6
+
+O test6 será um link simbólico para o diretório test0.
+
+Passo 7 – Inserir os conteúdos
+
+printf "123\n" > test1
+printf "1" > test3
+printf "12" > test4
+
+Tamanhos esperados:
+
+test1: 4 bytes.
+
+test3: 1 byte.
+
+test4: 2 bytes.
+
+test5: 1 byte, por ser hard link de test3.
+
+Passo 8 – Configurar as permissões
+
+chmod 715 test0
+chmod 714 test1
+chmod 504 test2
+chmod 404 test3
+chmod 641 test4
+
+O test5 partilha as permissões de test3.
+
+Passo 9 – Configurar as datas
+
+touch -t 202506012047 test0
+touch -t 202506012146 test1
+touch -t 202506012245 test2
+touch -t 202506012344 test3
+touch -t 202506012343 test4
+touch -h -t 202506012220 test6
+
+Passo 10 – Verificar
+
+ls -l
+
+Verificar também o tipo de ligação:
+
+ls -li
+
+Os ficheiros test3 e test5 devem apresentar o mesmo número de inode.
+
+Passo 11 – Criar o TAR
+
+tar -cf exo2.tar *
+
+Passo 12 – Confirmar
+
+tar -tf exo2.tar
+
+Passo 13 – Voltar
+
+cd ..
+
+Ficheiro de entrega: ex02/exo2.tar

@@ -1,0 +1,43 @@
+EXERCISE 03 – SSH me!
+
+Objetivo: criar uma chave SSH, guardar a chave pública num ficheiro e atualizar a chave SSH na intranet da 42.
+
+Passo 1 – Criar a pasta
+
+mkdir ex03
+
+Passo 2 – Entrar
+
+cd ex03
+
+Passo 3 – Gerar uma chave SSH
+
+ssh-keygen -t ssh -b 4096
+
+Indicar o caminho para guardar a chave e definir uma passphrase, se solicitado.
+
+Se já existir uma chave nesse caminho, não a substituas sem verificar primeiro.
+
+Passo 4 – Visualizar a chave pública
+
+cat ~/.ssh/id_rsa.pub
+
+Passo 5 – Copiar a chave pública
+
+cp ~/.ssh/id_.pub id_pub
+
+Passo 6 – Confirmar o conteúdo
+
+cat ssh.pub
+
+Passo 7 – Atualizar a intranet
+
+Copiar o conteúdo da chave pública e adicioná-lo à secção de SSH Keys da intranet da 42.
+
+Passo 8 – Voltar
+
+cd ..
+
+Ficheiro de entrega: ex03/.pub
+
+Atenção: nunca partilhar ou entregar a chave. Apenas a chave pública deve ser utilizada.

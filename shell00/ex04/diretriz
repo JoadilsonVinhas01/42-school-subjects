@@ -1,0 +1,45 @@
+EXERCISE 04 – midLS
+
+Objetivo: criar um ficheiro chamado midLS contendo um comando que lista os ficheiros e diretórios da pasta atual, separados por vírgula e espaço, ordenados pela data de modificação e com / depois dos diretórios.
+
+Passo 1 – Criar a pasta
+
+mkdir ex04
+
+Passo 2 – Entrar
+
+cd ex04
+
+Passo 3 – Criar o ficheiro
+
+touch midLS
+
+Passo 4 – Escrever o comando
+
+echo "ls -mpt" > midLS
+
+Passo 5 – Compreender as opções
+
+-m: separa os elementos por vírgulas.
+
+-p: acrescenta / aos diretórios.
+
+-t: ordena pela data de modificação, do mais recente para o mais antigo.
+
+Passo 6 – Verificar o conteúdo
+
+cat midLS
+
+Resultado:
+
+ls -mpt
+
+Passo 7 – Testar
+
+bash midLS
+
+Passo 8 – Voltar
+
+cd ..
+
+Ficheiro de entrega: ex04/midLS

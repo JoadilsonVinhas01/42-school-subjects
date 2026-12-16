@@ -1,0 +1,47 @@
+EXERCISE 07 – diff
+
+Objetivo: criar um ficheiro chamado b, trabalhando com a comparação de ficheiros através do comando diff.
+
+Passo 1 – Criar a pasta
+
+mkdir ex07
+
+Passo 2 – Entrar
+
+cd ex07
+
+Passo 3 – Criar o ficheiro a para testes locais
+
+touch a
+
+Passo 4 – Inserir o conteúdo do enunciado
+
+nano a
+
+Inserir o texto Star Wars apresentado na página 15 do subject, respeitando as linhas e quebras de linha.
+
+Passo 5 – Criar o ficheiro b
+
+touch b
+
+Passo 6 – Comparar os ficheiros
+
+diff a b
+
+Passo 7 – Guardar as diferenças
+
+diff a b > sw.diff
+
+Passo 8 – Visualizar
+
+cat sw.diff
+
+Passo 9 – Estudar o comando patch
+
+man patch
+
+Passo 10 – Voltar
+
+cd ..
+
+Ficheiro de entrega: ex07/b

@@ -1,0 +1,41 @@
+EXERCISE 05 – Git commit
+
+Objetivo: criar um script que apresenta os identificadores completos dos últimos cinco commits do repositório Git.
+
+Passo 1 – Criar a pasta
+
+mkdir ex05
+
+Passo 2 – Entrar
+
+cd ex05
+
+Passo 3 – Criar o ficheiro
+
+touch git_commit.sh
+
+Passo 4 – Escrever o comando
+
+echo 'git log -5 --format="%H"' > git_commit.sh
+
+Passo 5 – Visualizar
+
+cat git_commit.sh
+
+Passo 6 – Testar
+
+O teste deve ser realizado dentro de um repositório Git com histórico de commits.
+
+bash git_commit.sh
+
+Passo 7 – Verificar a formatação
+
+bash git_commit.sh | cat -e
+
+Cada identificador deve aparecer numa linha e terminar com $ na visualização.
+
+Passo 8 – Voltar
+
+cd ..
+
+Ficheiro de entrega: ex05/git_commit.sh

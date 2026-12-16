@@ -1,0 +1,46 @@
+EXERCISE 09 – ft_magic
+
+Objetivo: criar um ficheiro magic que identifica ficheiros que contenham a sequência 42 a partir do 42.º byte.
+
+Passo 1 – Criar a pasta
+
+mkdir ex09
+
+Passo 2 – Entrar
+
+cd ex09
+
+Passo 3 – Criar o ficheiro
+
+touch ft_magic
+
+Passo 4 – Escrever a regra magic
+
+echo '41 string 42 42 file' > ft_magic
+
+Passo 5 – Visualizar
+
+cat ft_magic
+
+Conteúdo esperado:
+
+41 string 42 42 file
+
+Passo 6 – Criar um ficheiro de teste
+
+head -c 41 /dev/zero > teste
+printf '42' >> teste
+
+Passo 7 – Testar
+
+file -m ft_magic teste
+
+Resultado esperado:
+
+teste: 42 file
+
+Passo 8 – Voltar
+
+cd ..
+
+Ficheiro de entrega: ex09/ft_magic

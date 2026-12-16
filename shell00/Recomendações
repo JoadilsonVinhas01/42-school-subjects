@@ -1,0 +1,21 @@
+RECOMENDAÇÕES PARA A SUBMISSÃO
+
+1. Confirmar que todos os nomes correspondem exatamente aos indicados no subject.
+
+2. Verificar as permissões e os tamanhos dos ficheiros.
+
+3. Confirmar que os arquivos TAR contêm os elementos corretos.
+
+4. Não entregar ficheiros de teste.
+
+5. Não acrescentar ficheiros desnecessários.
+
+6. Testar os scripts num ambiente Linux.
+
+7. Fazer push do trabalho para o repositório Git.
+
+8. Consultar sempre o subject oficial, pois as instruções podem ser atualizadas.
+
+Lembra-te: na 42, não basta o exercício funcionar. É necessário cumprir rigorosamente os requisitos do subject, porque a Moulinette e os colegas irão avaliar o trabalho.
+
+Bom trabalho e boa Piscine!

@@ -1,0 +1,43 @@
+EXERCISE 00 – Z
+
+Objetivo: criar um ficheiro chamado z que apresente a letra Z seguida de uma quebra de linha quando utilizado com o comando cat.
+
+Passo 1 – Criar a pasta
+
+mkdir ex00
+
+Passo 2 – Entrar na pasta
+
+cd ex00
+
+Passo 3 – Criar o ficheiro
+
+touch z
+
+Passo 4 – Escrever a letra Z
+
+echo "Z" > z
+
+Passo 5 – Visualizar o conteúdo
+
+cat z
+
+Resultado esperado:
+
+Z
+
+Passo 6 – Verificar a quebra de linha
+
+cat -e z
+
+Resultado:
+
+Z$
+
+O símbolo $ representa o final da linha.
+
+Passo 7 – Voltar à pasta principal
+
+cd ..
+
+Ficheiro de entrega: ex00/z

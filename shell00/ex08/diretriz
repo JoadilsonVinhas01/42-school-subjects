@@ -1,0 +1,47 @@
+EXERCISE 08 – clean
+
+Objetivo: criar um ficheiro chamado clean contendo um único comando que procura e apaga ficheiros terminados em ~ ou cujos nomes começam e terminam por #.
+
+Passo 1 – Criar a pasta
+
+mkdir ex08
+
+Passo 2 – Entrar
+
+cd ex08
+
+Passo 3 – Criar o ficheiro
+
+touch clean
+
+Passo 4 – Escrever o comando
+
+echo "find . -type f \( -name '*~' -o -name '#*#' \) -print -delete" > clean
+
+Passo 5 – Visualizar
+
+cat clean
+
+Passo 6 – Criar ficheiros de teste
+
+touch teste~
+touch '#teste#'
+touch normal.txt
+
+Passo 7 – Executar
+
+bash clean
+
+Passo 8 – Verificar
+
+ls -la
+
+Os ficheiros teste~ e #teste# devem ter sido eliminados.
+
+O ficheiro normal.txt deve continuar presente.
+
+Passo 9 – Voltar
+
+cd ..
+
+Ficheiro de entrega: ex08/clean
