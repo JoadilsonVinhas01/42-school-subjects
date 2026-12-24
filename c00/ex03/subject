@@ -1,0 +1,8 @@
+ex03 – ft_print_numbers
+- Pasta: ex03/
+- Ficheiro: ft_print_numbers.c
+- Funções autorizadas: write
+Escreva uma função que exiba todos os dígitos, em uma única linha, em ordem crescente.
+
+Protótipo:
+void ft_print_numbers(void);

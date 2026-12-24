@@ -1,0 +1,8 @@
+ex01 – ft_print_alphabet
+- Pasta: ex01/
+- Ficheiro: ft_print_alphabet.c
+- Funções autorizadas: write
+Escreva uma função que exiba o alfabeto em minúsculas, numa única linha, em ordem crescente, começando pela letra a.
+
+Protótipo:
+void ft_print_alphabet(void);

@@ -1,0 +1,12 @@
+ex00 – ft_putchar
+- Pasta: ex00/
+- Ficheiro: ft_putchar.c
+- Funções autorizadas: write
+Escreva uma função que exiba o caractere passado como parâmetro.
+
+Protótipo:
+void ft_putchar(char c);
+
+
+Para exibir o caractere, deve utilizar:
+write(1, &c, 1);

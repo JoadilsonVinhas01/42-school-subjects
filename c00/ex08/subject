@@ -1,0 +1,16 @@
+ex08 – ft_print_combn
+- Pasta: ex08/
+- Ficheiro: ft_print_combn.c
+- Funções autorizadas: write
+Escreva uma função que exiba todas as diferentes combinações de n números em ordem crescente.
+
+Condições:
+- n será tal que: 0 < n < 10.
+- Todas as combinações devem apresentar dígitos diferentes.
+- Os dígitos devem estar em ordem crescente.
+Se n = 2, o resultado será:
+01, 02, 03, ..., 09, 12, ..., 79, 89
+
+
+Protótipo:
+void ft_print_combn(int n);

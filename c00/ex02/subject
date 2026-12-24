@@ -1,0 +1,8 @@
+ex02 – ft_print_reverse_alphabet
+- Pasta: ex02/
+- Ficheiro: ft_print_reverse_alphabet.c
+- Funções autorizadas: write
+Escreva uma função que exiba o alfabeto em minúsculas, numa única linha, em ordem decrescente, começando pela letra z.
+
+Protótipo:
+void ft_print_reverse_alphabet(void);

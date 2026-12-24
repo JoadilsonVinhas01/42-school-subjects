@@ -1,0 +1,18 @@
+ex07 – ft_putnbr
+- Pasta: ex07/
+- Ficheiro: ft_putnbr.c
+- Funções autorizadas: write
+Escreva uma função que exiba um número passado como parâmetro.
+
+A função deverá ser capaz de representar a totalidade dos valores possíveis numa variável do tipo int.
+
+Protótipo:
+void ft_putnbr(int nb);
+
+
+Exemplo:
+ft_putnbr(42);
+
+
+Resultado:
+42
